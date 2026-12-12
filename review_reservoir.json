@@ -1,212 +1,5 @@
 [
   {
-    "dedupe_key": "vantaan kaupunki|helsinge skola och helsinge gymnasium vikarie i matematik och kemi|vantaan kaupunki",
-    "date_seen": "2026-11-06",
-    "company": "Kuntarekry",
-    "title": "Helsinge skola och Helsinge gymnasium, vikarie i matematik och kemi",
-    "location": "Vantaan kaupunki",
-    "source": "Kuntarekry",
-    "score": 51,
-    "recommendation": "Review",
-    "positive_signals": [
-      "operations / coordination / process core: process, system",
-      "location: vantaa"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://kuntarekry.fi/fi/tyopaikat/helsinge-skola-och-helsinge-gymnasium-vikarie-i-matematik-och-kemi-vantaa-18772/"
-  },
-  {
-    "dedupe_key": "?|kehityspäällikkö data & projektit|helsinki",
-    "date_seen": "2026-11-06",
-    "company": "Manpower",
-    "title": "Kehityspäällikkö, data & projektit",
-    "location": "Helsinki, Uusimaa",
-    "source": "Manpower",
-    "score": 65,
-    "recommendation": "Review",
-    "positive_signals": [
-      "operations / coordination / process core: dokumentointi, hallinto, järjestelmä, pääkäyttäjä, sidosryhmä, tiedonhallinta",
-      "SAP / P2P / invoices: toimittaja",
-      "process development: dokumentointi",
-      "coordination / project: muutos, sidosryhmä",
-      "supply chain: logistiikka",
-      "location: helsinki, hybridi, hybrid"
-    ],
-    "negative_signals": [
-      "seniority risk: päällikkö",
-      "data / BI / analytics risk: power bi,  bi , analytiikka"
-    ],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": true,
-    "domain_risk": false,
-    "data_bi_risk": true,
-    "seniority_penalty": 25,
-    "domain_penalty": 0,
-    "data_bi_penalty": 18,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [
-      "seniority risk",
-      "data / BI / analytics risk"
-    ],
-    "trigger_terms": [
-      "päällikkö",
-      "power bi",
-      " bi ",
-      "analytiikka"
-    ],
-    "risks": [
-      {
-        "group": "seniority risk",
-        "keywords": [
-          "päällikkö"
-        ]
-      },
-      {
-        "group": "data / BI / analytics risk",
-        "keywords": [
-          "power bi",
-          " bi ",
-          "analytiikka"
-        ]
-      }
-    ],
-    "url": "https://www.manpower.fi/tyo/kehityspaallikko-data-and-projektit-287088"
-  },
-  {
-    "dedupe_key": "?|it tukipalvelun asiantuntija osa aikainen|turku",
-    "date_seen": "2026-11-06",
-    "company": "Manpower",
-    "title": "IT-tukipalvelun asiantuntija, osa-aikainen",
-    "location": "Turku, Lounais-Suomi",
-    "source": "Manpower",
-    "score": 45,
-    "recommendation": "Review",
-    "positive_signals": [
-      "coordination / project: asiakaspalvelu",
-      "location: turku, etätyö"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://www.manpower.fi/tyo/it-tukipalvelun-asiantuntija-osa-aikainen-287038"
-  },
-  {
-    "dedupe_key": "anora|treasury specialist|helsinki",
-    "date_seen": "2026-11-06",
-    "company": "aTalent",
-    "title": "Treasury Specialist",
-    "location": "Helsinki",
-    "source": "aTalent",
-    "score": 39,
-    "recommendation": "Review",
-    "positive_signals": [
-      "location: helsinki"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/anora-treasury-specialist-394895"
-  },
-  {
-    "dedupe_key": "?|tekninen projektipäällikkö forcit defence|salo",
-    "date_seen": "2026-11-06",
-    "company": "Adecco",
-    "title": "Tekninen projektipäällikkö, FORCIT Defence",
-    "location": "Tampere, Salo, Hanko",
-    "source": "Adecco",
-    "score": 65,
-    "recommendation": "Review",
-    "positive_signals": [
-      "operations / coordination / process core: dokumentointi, järjestelmä, käyttöönotto, ongelmanratkaisu",
-      "SAP / P2P / invoices: toimittaja",
-      "process development: dokumentointi",
-      "coordination / project: projektinhallinta",
-      "location: etätyö"
-    ],
-    "negative_signals": [
-      "seniority risk: johtava, päällikkö"
-    ],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": true,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 25,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [
-      "seniority risk"
-    ],
-    "trigger_terms": [
-      "johtava",
-      "päällikkö"
-    ],
-    "risks": [
-      {
-        "group": "seniority risk",
-        "keywords": [
-          "johtava",
-          "päällikkö"
-        ]
-      }
-    ],
-    "url": "https://recruitment.fi.adecco.com/jobs/8655148-tekninen-projektipaallikko-forcit-defence"
-  },
-  {
     "dedupe_key": "caverion|sähkösuunnittelun projekti insinööri|vantaa",
     "date_seen": "2026-11-13",
     "company": "aTalent",
@@ -996,5 +789,362 @@
     "trigger_terms": [],
     "risks": [],
     "url": "https://atalent.fi/open-position/atalent-avoin-hakemus-rekrytoinnin-tyotehtaviin-atalentille-77716"
+  },
+  {
+    "dedupe_key": "finavia|markkinointi ja viestintäasiantuntija vantaa|vantaa",
+    "date_seen": "2026-12-12",
+    "company": "Finavia",
+    "title": "Markkinointi- ja viestintäasiantuntija, Vantaa",
+    "location": "Markkinointi- ja viestintäasiantuntija, Vantaa",
+    "source": "Finavia",
+    "score": 45,
+    "recommendation": "Review",
+    "positive_signals": [
+      "SAP / P2P / invoices: sap",
+      "location: vantaa, helsinki, hybridi, hybrid, etätyö"
+    ],
+    "negative_signals": [
+      "seniority risk: head of",
+      "sales / commercial: myynti"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 18,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk",
+      "sales / commercial"
+    ],
+    "trigger_terms": [
+      "head of",
+      "myynti"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "head of"
+        ]
+      },
+      {
+        "group": "sales / commercial",
+        "keywords": [
+          "myynti"
+        ]
+      }
+    ],
+    "url": "https://finavia.rekrytointi.com/paikat/index.php?jid=1185&key=&o=A_RJ&rspvt=teqoozf4vhwcggo0wo4oks4go8kgosg"
+  },
+  {
+    "dedupe_key": "kokkolan kaupunki|projektipäällikkö teollisuuskeskittymien älykkäät ratkaisut hankkeeseen|kokkolan kaupunki",
+    "date_seen": "2026-12-12",
+    "company": "Kuntarekry",
+    "title": "Projektipäällikkö, Teollisuuskeskittymien älykkäät ratkaisut -hankkeeseen",
+    "location": "Kokkolan kaupunki",
+    "source": "Kuntarekry",
+    "score": 50,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: hallinto, sidosryhmä, sidosryhmäyhteistyö",
+      "coordination / project: sidosryhmä",
+      "location: etätyö"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": true,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 25,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/projektipaallikko-teollisuuskeskittymien-alykkaat-ratkaisut-hankkeeseen-kok-01-9-26/"
+  },
+  {
+    "dedupe_key": "helsingin kaupunki|yksikönjohtaja talous ja hankinta|helsingin kaupunki",
+    "date_seen": "2026-12-12",
+    "company": "Kuntarekry",
+    "title": "Yksikönjohtaja, talous ja hankinta",
+    "location": "Helsingin kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: hallinto, järjestelmä",
+      "SAP / P2P / invoices: sap, toimittaja",
+      "process development: koulutus",
+      "coordination / project: muutos",
+      "location: helsinki"
+    ],
+    "negative_signals": [],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": true,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [],
+    "trigger_terms": [],
+    "risks": [],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/yksikonjohtaja-talous-ja-hankinta-kanslia-07-4-26/"
+  },
+  {
+    "dedupe_key": "turun kaupunki|viestintäasiantuntija työyhteisöviestintä|turun kaupunki",
+    "date_seen": "2026-12-12",
+    "company": "Kuntarekry",
+    "title": "Viestintäasiantuntija, Työyhteisöviestintä",
+    "location": "Turun kaupunki",
+    "source": "Kuntarekry",
+    "score": 76,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: hallinto, ongelmanratkaisu, prosessi",
+      "process development: prosessi",
+      "location: turku, etätyö"
+    ],
+    "negative_signals": [
+      "domain experience risk: sote"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": true,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 38,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "domain experience risk"
+    ],
+    "trigger_terms": [
+      "sote"
+    ],
+    "risks": [
+      {
+        "group": "domain experience risk",
+        "keywords": [
+          "sote"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/viestintaasiantuntija-tyoyhteisoviestinta-tku00-04-103-26/"
+  },
+  {
+    "dedupe_key": "?|product sales assistant|helsinki",
+    "date_seen": "2026-12-12",
+    "company": "Manpower",
+    "title": "Product Sales Assistant",
+    "location": "Helsinki, Uusimaa",
+    "source": "Manpower",
+    "score": 53,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: coordination, erp, process",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: manager",
+      "sales / commercial: sales"
+    ],
+    "gate_reasons": [
+      "English is a strong working-language requirement"
+    ],
+    "gate_limit": 85,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 18,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "English is a strong working-language requirement",
+    "risk_groups": [
+      "seniority risk",
+      "sales / commercial"
+    ],
+    "trigger_terms": [
+      "manager",
+      "sales"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "manager"
+        ]
+      },
+      {
+        "group": "sales / commercial",
+        "keywords": [
+          "sales"
+        ]
+      }
+    ],
+    "url": "https://www.manpower.fi/tyo/product-sales-assistant-286164"
+  },
+  {
+    "dedupe_key": "?|legal support echa|helsinki",
+    "date_seen": "2026-12-12",
+    "company": "Manpower",
+    "title": "Legal support - ECHA",
+    "location": "Helsinki, Uusimaa",
+    "source": "Manpower",
+    "score": 39,
+    "recommendation": "Review",
+    "positive_signals": [
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: manager"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "manager"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "manager"
+        ]
+      }
+    ],
+    "url": "https://www.manpower.fi/tyo/legal-support-echa-277044"
+  },
+  {
+    "dedupe_key": "caverion|projekti insinööri sähköasemaprojektien pariin|turku",
+    "date_seen": "2026-12-12",
+    "company": "aTalent",
+    "title": "Projekti-insinööri sähköasemaprojektien pariin",
+    "location": "Turku, Vantaa, Kuopio, Seinäjoki, Tampere",
+    "source": "aTalent",
+    "score": 35,
+    "recommendation": "Review",
+    "positive_signals": [
+      "location: turku, vantaa"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://atalent.fi/open-position/caverion-projekti-insinoori-sahkoasemaprojektien-pariin-403137"
+  },
+  {
+    "dedupe_key": "tesi|senior analyst|helsinki",
+    "date_seen": "2026-12-12",
+    "company": "aTalent",
+    "title": "Senior Analyst",
+    "location": "Helsinki",
+    "source": "aTalent",
+    "score": 45,
+    "recommendation": "Review",
+    "positive_signals": [
+      "coordination / project: sidosryhmä",
+      "location: helsinki"
+    ],
+    "negative_signals": [],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [],
+    "trigger_terms": [],
+    "risks": [],
+    "url": "https://atalent.fi/open-position/tesi-senior-analyst-402232"
   }
 ]
