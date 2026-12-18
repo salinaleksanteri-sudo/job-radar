@@ -1,251 +1,5 @@
 [
   {
-    "dedupe_key": "caverion|sähkösuunnittelun projekti insinööri|vantaa",
-    "date_seen": "2026-11-13",
-    "company": "aTalent",
-    "title": "Sähkösuunnittelun projekti-insinööri",
-    "location": "Tampere, Vantaa",
-    "source": "aTalent",
-    "score": 35,
-    "recommendation": "Review",
-    "positive_signals": [
-      "location: vantaa"
-    ],
-    "negative_signals": [
-      "seniority risk: päällikkö"
-    ],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [
-      "seniority risk"
-    ],
-    "trigger_terms": [
-      "päällikkö"
-    ],
-    "risks": [
-      {
-        "group": "seniority risk",
-        "keywords": [
-          "päällikkö"
-        ]
-      }
-    ],
-    "url": "https://atalent.fi/open-position/caverion-sahkosuunnittelun-projekti-insinoori-396536"
-  },
-  {
-    "dedupe_key": "berner|data & finance trainee medlab|helsinki",
-    "date_seen": "2026-11-13",
-    "company": "aTalent",
-    "title": "Data & Finance Trainee (MedLab)",
-    "location": "Helsinki, Vantaa",
-    "source": "aTalent",
-    "score": 35,
-    "recommendation": "Review",
-    "positive_signals": [
-      "location: vantaa, helsinki"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/berner-oy-data-finance-trainee-medlab-396217"
-  },
-  {
-    "dedupe_key": "berner|supply chain management trainee|vantaa",
-    "date_seen": "2026-11-13",
-    "company": "aTalent",
-    "title": "Supply Chain Management Trainee",
-    "location": "Vantaa",
-    "source": "aTalent",
-    "score": 40,
-    "recommendation": "Review",
-    "positive_signals": [
-      "supply chain: supply chain, toimitusketju",
-      "location: vantaa"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/berner-oy-supply-chain-management-trainee-395889"
-  },
-  {
-    "dedupe_key": "helsingin kaupunki|viestintäasiantuntija asiakasviestintä ja sosiaalinen media|helsingin kaupunki",
-    "date_seen": "2026-11-17",
-    "company": "Kuntarekry",
-    "title": "Viestintäasiantuntija, asiakasviestintä ja sosiaalinen media",
-    "location": "Helsingin kaupunki",
-    "source": "Kuntarekry",
-    "score": 48,
-    "recommendation": "Review",
-    "positive_signals": [
-      "coordination / project: muutos",
-      "location: helsinki, etätyö"
-    ],
-    "negative_signals": [
-      "data / BI / analytics risk: analytiikka"
-    ],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": true,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 18,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [
-      "data / BI / analytics risk"
-    ],
-    "trigger_terms": [
-      "analytiikka"
-    ],
-    "risks": [
-      {
-        "group": "data / BI / analytics risk",
-        "keywords": [
-          "analytiikka"
-        ]
-      }
-    ],
-    "url": "https://kuntarekry.fi/fi/tyopaikat/viestintaasiantuntija-asiakasviestinta-ja-sosiaalinen-media-typa-01-9-26/"
-  },
-  {
-    "dedupe_key": "esl shipping|johdon assistentti|helsinki",
-    "date_seen": "2026-11-17",
-    "company": "aTalent",
-    "title": "Johdon assistentti",
-    "location": "Helsinki",
-    "source": "aTalent",
-    "score": 41,
-    "recommendation": "Review",
-    "positive_signals": [
-      "coordination / project: muutos",
-      "location: helsinki"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/esl-shipping-johdon-assistentti-397543"
-  },
-  {
-    "dedupe_key": "continental rengas|senior accountant|espoo",
-    "date_seen": "2026-11-17",
-    "company": "aTalent",
-    "title": "Senior Accountant",
-    "location": "Espoo",
-    "source": "aTalent",
-    "score": 42,
-    "recommendation": "Review",
-    "positive_signals": [
-      "process development: prosessi"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/continental-rengas-oy-senior-accountant-397501"
-  },
-  {
-    "dedupe_key": "supercell|audiovisual support intern|helsinki",
-    "date_seen": "2026-11-17",
-    "company": "aTalent",
-    "title": "Audiovisual Support Intern",
-    "location": "Helsinki",
-    "source": "aTalent",
-    "score": 35,
-    "recommendation": "Review",
-    "positive_signals": [
-      "location: helsinki, hybrid"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/supercell-audiovisual-support-intern-397409"
-  },
-  {
     "dedupe_key": "avida bank|credit officer|helsinki",
     "date_seen": "2026-11-20",
     "company": "aTalent",
@@ -1146,5 +900,464 @@
     "trigger_terms": [],
     "risks": [],
     "url": "https://atalent.fi/open-position/tesi-senior-analyst-402232"
+  },
+  {
+    "dedupe_key": "vantaan kaupunki|varhaiskasvatuksen asiantuntija|vantaan kaupunki",
+    "date_seen": "2026-12-18",
+    "company": "Kuntarekry",
+    "title": "Varhaiskasvatuksen asiantuntija",
+    "location": "Vantaan kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: järjestelmä, prosessi",
+      "process development: koulutus, prosessi",
+      "location: vantaa, hybridi, hybrid"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [
+      "formal language requirement risk"
+    ],
+    "gate_limit": 55,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "formal language requirement risk",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/varhaiskasvatuksen-asiantuntija-vantaa-19042/"
+  },
+  {
+    "dedupe_key": "helsingin kaupunki|tiimipäällikkö yleisten maa ja vesialueiden vuokraus|helsingin kaupunki",
+    "date_seen": "2026-12-18",
+    "company": "Kuntarekry",
+    "title": "Tiimipäällikkö, yleisten maa- ja vesialueiden vuokraus",
+    "location": "Helsingin kaupunki",
+    "source": "Kuntarekry",
+    "score": 40,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: asiakaspalvelu, järjestelmä",
+      "process development: koulutus",
+      "coordination / project: asiakaspalvelu",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": true,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 25,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/tiimipaallikko-yleisten-maa-ja-vesialueiden-vuokraus-kymp-03-62-26/"
+  },
+  {
+    "dedupe_key": "hsl helsingin seudun liikenne -kuntayhtymä|turvallisuusasiantuntija|hsl helsingin seudun liikenne -kuntayhtymä",
+    "date_seen": "2026-12-18",
+    "company": "Kuntarekry",
+    "title": "Turvallisuusasiantuntija",
+    "location": "HSL Helsingin seudun liikenne -kuntayhtymä",
+    "source": "Kuntarekry",
+    "score": 39,
+    "recommendation": "Review",
+    "positive_signals": [
+      "coordination / project: sidosryhmä",
+      "resource planning: tilannekuva",
+      "location: helsinki, hybridi, hybrid, etätyö"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö",
+      "data / BI / analytics risk: analytiikka"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": true,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 18,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk",
+      "data / BI / analytics risk"
+    ],
+    "trigger_terms": [
+      "päällikkö",
+      "analytiikka"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      },
+      {
+        "group": "data / BI / analytics risk",
+        "keywords": [
+          "analytiikka"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/turvallisuusasiantuntija-758536/"
+  },
+  {
+    "dedupe_key": "helsingin kaupunki|projektipäällikkö suuret infrahankkeet|helsingin kaupunki",
+    "date_seen": "2026-12-18",
+    "company": "Kuntarekry",
+    "title": "Projektipäällikkö,  suuret infrahankkeet",
+    "location": "Helsingin kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: hallinto, järjestelmä",
+      "SAP / P2P / invoices: sap",
+      "process development: koulutus",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": true,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 25,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/projektipaallikko-suuret-infrahankkeet-kymp-02-55-26/"
+  },
+  {
+    "dedupe_key": "helsingin kaupunki|projektinjohtaja puistojen ja viheralueiden rakennuttaminen|helsingin kaupunki",
+    "date_seen": "2026-12-18",
+    "company": "Kuntarekry",
+    "title": "Projektinjohtaja, puistojen ja viheralueiden rakennuttaminen",
+    "location": "Helsingin kaupunki",
+    "source": "Kuntarekry",
+    "score": 65,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: hallinto, järjestelmä, sidosryhmä, sidosryhmäyhteistyö",
+      "SAP / P2P / invoices: sap",
+      "process development: koulutus",
+      "coordination / project: sidosryhmä",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": true,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 25,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/projektinjohtaja-puistojen-ja-viheralueiden-rakennuttaminen-kymp-02-57-26/"
+  },
+  {
+    "dedupe_key": "helsingin kaupunki|kehittämisasiantuntija|helsingin kaupunki",
+    "date_seen": "2026-12-18",
+    "company": "Kuntarekry",
+    "title": "kehittämisasiantuntija",
+    "location": "Helsingin kaupunki",
+    "source": "Kuntarekry",
+    "score": 53,
+    "recommendation": "Review",
+    "positive_signals": [
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/kehittamisasiantuntija-kuva-04-38-26/"
+  },
+  {
+    "dedupe_key": "vantaan kaupunki|hr suunnittelija työaika|vantaan kaupunki",
+    "date_seen": "2026-12-18",
+    "company": "Kuntarekry",
+    "title": "HR-suunnittelija, työaika",
+    "location": "Vantaan kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: asiakaspalvelu, järjestelmä, koordinaattori, prosessi, pääkäyttäjä",
+      "SAP / P2P / invoices: toimittaja",
+      "process development: koulutus, prosessi",
+      "coordination / project: koordinaattori, asiakaspalvelu",
+      "location: vantaa, hybridi, hybrid"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [
+      "formal language requirement risk"
+    ],
+    "gate_limit": 55,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "formal language requirement risk",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/hr-suunnittelija-tyoaika-vantaa-19059/"
+  },
+  {
+    "dedupe_key": "verohallinto|kaksikielisiä verotuksen ammattilaisia työnantajasuoritusten valvonnan ja tuotonmaksun tehtäviin vt 7|verohallinto",
+    "date_seen": "2026-12-18",
+    "company": "Valtiolle",
+    "title": "Kaksikielisiä verotuksen ammattilaisia työnantajasuoritusten valvonnan ja tuotonmaksun tehtäviin, vt.7",
+    "location": "Verohallinto",
+    "source": "Valtiolle",
+    "score": 39,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: asiakaspalvelu, hallinto, järjestelmä",
+      "coordination / project: muutos, asiakaspalvelu, neuvonta",
+      "location: turku, helsinki, hybridi, hybrid, etätyö"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö",
+      "domain experience risk: verohallinto, verotus",
+      "tax domain: verovalvonta"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": true,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 36,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk",
+      "domain experience risk",
+      "tax domain"
+    ],
+    "trigger_terms": [
+      "päällikkö",
+      "verohallinto",
+      "verotus",
+      "verovalvonta"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      },
+      {
+        "group": "domain experience risk",
+        "keywords": [
+          "verohallinto",
+          "verotus"
+        ]
+      },
+      {
+        "group": "tax domain",
+        "keywords": [
+          "verovalvonta"
+        ]
+      }
+    ],
+    "url": "https://valtiolle.fi/fi/tyopaikat/kaksikielisia-verotuksen-ammattilaisia-tyonantajasuoritusten-valvonnan-ja-tuotonmaksun-tehtaviin-vt.7-27143/"
+  },
+  {
+    "dedupe_key": "?|junior analyytikko sijoitusallokaatio kesätyö ilmarinen|helsinki",
+    "date_seen": "2026-12-18",
+    "company": "Adecco",
+    "title": "Junior Analyytikko, sijoitusallokaatio, kesätyö, Ilmarinen",
+    "location": "Helsinki",
+    "source": "Adecco",
+    "score": 29,
+    "recommendation": "Review",
+    "positive_signals": [
+      "process development: koulutus",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: johtava",
+      "data / BI / analytics risk: analytiikka"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": true,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 18,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk",
+      "data / BI / analytics risk"
+    ],
+    "trigger_terms": [
+      "johtava",
+      "analytiikka"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "johtava"
+        ]
+      },
+      {
+        "group": "data / BI / analytics risk",
+        "keywords": [
+          "analytiikka"
+        ]
+      }
+    ],
+    "url": "https://recruitment.fi.adecco.com/jobs/8909134-junior-analyytikko-sijoitusallokaatio-kesatyo-ilmarinen"
   }
 ]
