@@ -1,13 +1,13 @@
-Job Radar run: 2026-12-18 14:47:24
+Job Radar run: 2026-12-25 15:32:14
 Build: TZ1-SERVICE-COORDINATION-FINAL-20261026-B
 Checking jobs...
 Kuntarekry endpoint: https://kuntarekry.fi/fi/api/json-jobs/ [200]
 Kuntarekry payload keys: ['filters', 'jobs', 'orgs', 'translations']
 Kuntarekry raw jobs in selected feed: 400
-Kuntarekry found: 67 (fetched 400, parsed 400, prefilter 67, errors 0)
+Kuntarekry found: 58 (fetched 400, parsed 400, prefilter 58, errors 0)
 Kuntarekry control — Unity C#: fetched=False, parsed=False, prefilter=False
 Kuntarekry control — Hankeasiantuntija, mielenterveys ja hyvinvointi: fetched=False, parsed=False, prefilter=False
-Valtiolle found: 4
+Valtiolle found: 5
 Could not fetch job description: https://www.turunvesihuolto.fi/tyopaikat/ — 404 Client Error: Not Found for url: https://www.turunvesihuolto.fi/tyopaikat/
 Company career pages found: 0
 Could not fetch Duunitori search: https://duunitori.fi/tyopaikat?haku=sap — 403 Client Error: Forbidden for url: https://duunitori.fi/tyopaikat?haku=sap
@@ -15,362 +15,56 @@ Could not fetch Duunitori search: https://duunitori.fi/tyopaikat?haku=koordinaat
 Could not fetch Duunitori search: https://duunitori.fi/tyopaikat?haku=taloushallinto — 403 Client Error: Forbidden for url: https://duunitori.fi/tyopaikat?haku=taloushallinto
 Could not fetch Duunitori search: https://duunitori.fi/tyopaikat?haku=asiantuntija&alue=Varsinais-Suomi — 403 Client Error: Forbidden for url: https://duunitori.fi/tyopaikat?haku=asiantuntija&alue=Varsinais-Suomi
 Duunitori found: 0 (from 0 listed, 0 candidates)
-Manpower found: 5 (from 72 listed, 8 candidates)
-Barona found: 20 (from 213 listed, 20 candidates)
-aTalent found: 8 (from 23 listed, 13 candidates)
-ICT DIRECT found: 4 (from 10 listed, 4 candidates)
-Adecco found: 7 (from 20 listed, 7 candidates)
+Manpower found: 5 (from 71 listed, 9 candidates)
+Barona found: 13 (from 199 listed, 13 candidates)
+aTalent found: 8 (from 21 listed, 11 candidates)
+ICT DIRECT found: 5 (from 11 listed, 5 candidates)
+Adecco found: 9 (from 20 listed, 9 candidates)
 StaffPoint found: 2 (from 6 listed, 2 candidates)
 Adiente found: 4 (from 8 listed, 4 candidates)
-Eezy found: 6 (from 18 listed, 6 candidates)
+Eezy found: 5 (from 16 listed, 5 candidates)
 
 Source summary:
 - Finavia: 2 job(s)
-- Kuntarekry: 67 job(s)
-- Valtiolle: 4 job(s)
+- Kuntarekry: 58 job(s)
+- Valtiolle: 5 job(s)
 - Company career pages: 0 job(s)
 - Duunitori: 0 job(s)
 - Manpower: 5 job(s)
-- Barona: 20 job(s)
+- Barona: 13 job(s)
 - aTalent: 8 job(s)
-- ICT DIRECT: 4 job(s)
-- Adecco: 7 job(s)
+- ICT DIRECT: 5 job(s)
+- Adecco: 9 job(s)
 - StaffPoint: 2 job(s)
 - Adiente: 4 job(s)
-- Eezy: 6 job(s)
-- Duplicates removed: 21
-- Total after filters: 108 job(s)
+- Eezy: 5 job(s)
+- Duplicates removed: 15
+- Total after filters: 101 job(s)
 
-
-======================================================================
-Kuntarekry — Tiimipäällikkö, yleisten maa- ja vesialueiden vuokraus
-======================================================================
-Location: Helsingin kaupunki
-Posted: 18.12.2026
-Deadline: 15.1.2027 15:00
-Fit score: 40/100
-Recommendation: Review
-
-Why it may fit:
-- operations / coordination / process core: asiakaspalvelu, järjestelmä
-- process development: koulutus
-- coordination / project: asiakaspalvelu
-
-Risks:
-- seniority risk: päällikkö
-- Seniority / too high level risk detected
-
-Link: https://kuntarekry.fi/fi/tyopaikat/tiimipaallikko-yleisten-maa-ja-vesialueiden-vuokraus-kymp-03-62-26/
-
-======================================================================
-Kuntarekry — Hankinta- ja talousasiantuntija
-======================================================================
-Location: Muuramen kunta
-Posted: 18.12.2026
-Deadline: 24.1.2027 14:00
-Fit score: 35/100
-Recommendation: Skip
-Gate limit: 35/100
-Gate reasons:
-- wrong geography + on-site/location-bound work
-
-Why it may fit:
-- operations / coordination / process core: asiakaspalvelu, hallinto, järjestelmä, prosessi
-- process development: prosessi
-- coordination / project: asiakaspalvelu
-
-Risks:
-- No obvious hard-domain risks found
-- Text may contain a hard experience requirement
-
-Link: https://kuntarekry.fi/fi/tyopaikat/hankinta-ja-talousasiantuntija-muu-04-19-26/
-
-======================================================================
-Kuntarekry — Yhteyskoordinaattori
-======================================================================
-Location: Helsingin kaupunki
-Posted: 18.12.2026
-Deadline: 11.1.2027 16:00
-Fit score: 93/100
-Recommendation: Apply
-
-Why it may fit:
-- operations / coordination / process core: asiakaspalvelu, järjestelmä, koordinaattori, käyttöönotto
-- process development: prosessi
-- coordination / project: koordinaattori, asiakaspalvelu
-
-Risks:
-- No obvious hard-domain risks found
-
-Link: https://kuntarekry.fi/fi/tyopaikat/yhteyskoordinaattori-kuva-02-59-26/
-
-======================================================================
-Kuntarekry — Kausityöntekijä
-======================================================================
-Location: Jämsän kaupunki
-Posted: 18.12.2026
-Deadline: 28.2.2027 16:00
-Fit score: 35/100
-Recommendation: Skip
-Gate limit: 35/100
-Gate reasons:
-- wrong geography + on-site/location-bound work
-
-Why it may fit:
-- SAP / P2P / invoices: sap
-- process development: koulutus
-- location: etätyö
-
-Risks:
-- No obvious hard-domain risks found
-
-Link: https://kuntarekry.fi/fi/tyopaikat/kausityontekija-jamsa-03-6-26/
-
-======================================================================
-Kuntarekry — Puutarhuri/Tiiminvetäjä
-======================================================================
-Location: Jämsän kaupunki
-Posted: 18.12.2026
-Deadline: 28.2.2027 23:59
-Fit score: 35/100
-Recommendation: Skip
-Gate limit: 35/100
-Gate reasons:
-- wrong geography + on-site/location-bound work
-
-Why it may fit:
-- SAP / P2P / invoices: sap
-- process development: koulutus
-- location: etätyö
-
-Risks:
-- No obvious hard-domain risks found
-
-Link: https://kuntarekry.fi/fi/tyopaikat/puutarhuri-tiiminvetaja-jamsa-03-5-26/
-
-======================================================================
-Kuntarekry — Projektipäällikkö
-======================================================================
-Location: Pietarsaaren kaupunki
-Posted: 18.12.2026
-Deadline: 11.1.2027 12:00
-Fit score: 0/100
-Recommendation: Skip
-Gate limit: 35/100
-Gate reasons:
-- wrong geography + on-site/location-bound work
-
-Why it may fit:
-- No strong positive matches yet
-
-Risks:
-- seniority risk: päällikkö
-- domain experience risk: energia-ala
-- Domain experience risk detected
-- Seniority / too high level risk detected
-
-Link: https://kuntarekry.fi/fi/tyopaikat/projektipaallikko-759414/
-
-======================================================================
-Kuntarekry — Kirjasto- ja kulttuuripäällikkö
-======================================================================
-Location: Nivalan kaupunki
-Posted: 18.12.2026
-Deadline: 10.1.2027 23:59
-Fit score: 28/100
-Recommendation: Skip
-Gate limit: 35/100
-Gate reasons:
-- wrong geography + on-site/location-bound work
-
-Why it may fit:
-- process development: koulutus
-- coordination / project: asiakaspalvelu
-- location: etätyö
-
-Risks:
-- seniority risk: päällikkö
-- Seniority / too high level risk detected
-
-Link: https://kuntarekry.fi/fi/tyopaikat/kirjasto-ja-kulttuuripaallikko-niv-04-1-26/
-
-======================================================================
-Kuntarekry — Kulttuurikoordinaattori
-======================================================================
-Location: Forssan kaupunki
-Posted: 18.12.2026
-Deadline: 7.1.2027 15:00
-Fit score: 35/100
-Recommendation: Skip
-Gate limit: 35/100
-Gate reasons:
-- wrong geography + on-site/location-bound work
-
-Why it may fit:
-- coordination / project: koordinaattori
-- location: etätyö
-
-Risks:
-- No obvious hard-domain risks found
-
-Link: https://kuntarekry.fi/fi/tyopaikat/kulttuurikoordinaattori-for-02-53-26/
-
-======================================================================
-Kuntarekry — Turvallisuusasiantuntija
-======================================================================
-Location: HSL Helsingin seudun liikenne -kuntayhtymä
-Posted: 18.12.2026
-Deadline: 6.1.2027 23:59
-Fit score: 39/100
-Recommendation: Review
-
-Why it may fit:
-- coordination / project: sidosryhmä
-- resource planning: tilannekuva
-- location: helsinki, hybridi, hybrid, etätyö
-
-Risks:
-- data / BI / analytics risk: analytiikka
-- Data / BI / analytics risk detected
-
-Link: https://kuntarekry.fi/fi/tyopaikat/turvallisuusasiantuntija-758536/
-
-======================================================================
-Kuntarekry — Opetuspalveluiden asiantuntijan vakituinen tehtävä
-======================================================================
-Location: Liperin kunta
-Posted: 18.12.2026
-Deadline: 18.1.2027 8:00
-Fit score: 0/100
-Recommendation: Skip
-Gate limit: 20/100
-Gate reasons:
-- hard skip professional domain
-- wrong geography + on-site/location-bound work
-
-Why it may fit:
-- process development: koulutus
-- location: etätyö
-
-Risks:
-- agriculture_animals: karja
-- Hard reject domain detected
-
-Link: https://kuntarekry.fi/fi/tyopaikat/opetuspalveluiden-asiantuntijan-vakituinen-tehtava-lip-02-26-26/
-
-======================================================================
-Kuntarekry — EU-erityisasiantuntija
-======================================================================
-Location: Uudenmaan liitto
-Posted: 18.12.2026
-Deadline: 12.1.2027 23:59
-Fit score: 0/100
-Recommendation: Skip
-Gate limit: 20/100
-Gate reasons:
-- hard skip professional domain
-
-Why it may fit:
-- process development: koulutus
-- coordination / project: neuvonta
-- location: helsinki
-
-Risks:
-- payroll / TE domain: lainsäädäntö
-- legal_court: edunvalvonta
-- Hard reject domain detected
-
-Link: https://kuntarekry.fi/fi/tyopaikat/eu-erityisasiantuntija-uud-01-7-26/
-
-======================================================================
-Kuntarekry — Hallintopalvelusihteeri
-======================================================================
-Location: Hämeenkyrön kunta
-Posted: 18.12.2026
-Deadline: 6.1.2027 23:59
-Fit score: 81/100
-Recommendation: Apply
-
-Why it may fit:
-- operations / coordination / process core: asianhallinta, hallinto, järjestelmä
-- location: etätyö
-
-Risks:
-- No obvious hard-domain risks found
-
-Link: https://kuntarekry.fi/fi/tyopaikat/hallintopalvelusihteeri-hmk-03-4-26/
-
-======================================================================
-Eezy — Logistiikkakeskuksen päällikkö
-======================================================================
-Location: Tampere, Pirkanmaa
-Posted: 2026-12-18T13:30:00
-Deadline: 2027-01-10T21:59:00
-Fit score: 0/100
-Recommendation: Skip
-Gate limit: 40/100
-Gate reasons:
-- wrong geography
-
-Why it may fit:
-- operations / coordination / process core: jatkuva parantaminen, järjestelmä, prosessi, toimintatapojen kehittäminen
-- process development: prosessi
-- coordination / project: muutos
-
-Risks:
-- seniority risk: päällikkö, manager
-- domain experience risk: sote
-- Domain experience risk detected
-- Seniority / too high level risk detected
-
-Link: https://ats.talentadore.com/apply/logistiikkakeskuksen-paallikko/m6rg7R
-
-======================================================================
-Kuntarekry — Asiantuntija
-======================================================================
-Location: Kokkolan kaupunki
-Posted: 18.12.2026
-Deadline: 7.1.2027 15:00
-Fit score: 35/100
-Recommendation: Skip
-Gate limit: 35/100
-Gate reasons:
-- wrong geography + on-site/location-bound work
-
-Why it may fit:
-- operations / coordination / process core: asiakaspalvelu, ongelmanratkaisu, prosessi, sidosryhmä
-- process development: koulutus, prosessi
-- coordination / project: sidosryhmä, asiakaspalvelu
-
-Risks:
-- No obvious hard-domain risks found
-
-Link: https://kuntarekry.fi/fi/tyopaikat/asiantuntija-kok-08-4-26/
 
 Source health report:
 - Finavia: fetched 2, parsed 2, prefilter 2, hard-pass 1, scored 2, A/M/R/S 0/0/1/1, errors 0 — OK. read OK
-- Kuntarekry: fetched 400, parsed 400, prefilter 67, hard-pass 15, scored 65, A/M/R/S 7/0/7/51, errors 0 — OK. Unity C#: fetched=False, parsed=False, prefilter=False; Hankeasiantuntija, mielenterveys ja hyvinvointi: fetched=False, parsed=False, prefilter=False
-- Valtiolle: fetched 12, parsed 12, prefilter 4, hard-pass 1, scored 4, A/M/R/S 0/0/1/3, errors 0 — OK. read OK
+- Kuntarekry: fetched 400, parsed 400, prefilter 58, hard-pass 8, scored 55, A/M/R/S 1/0/7/47, errors 0 — OK. Unity C#: fetched=False, parsed=False, prefilter=False; Hankeasiantuntija, mielenterveys ja hyvinvointi: fetched=False, parsed=False, prefilter=False
+- Valtiolle: fetched 12, parsed 12, prefilter 5, hard-pass 1, scored 5, A/M/R/S 0/0/1/4, errors 0 — OK. read OK
 - Company career pages: fetched 3, parsed 3, prefilter 0, hard-pass 0, scored 0, A/M/R/S 0/0/0/0, errors 0 — OK. checked configured generic pages; matched job links only
 - Duunitori: fetched 0, parsed 0, prefilter 0, hard-pass 0, scored 0, A/M/R/S 0/0/0/0, errors 0 — WARNING. 4 request(s) failed; 0 title-prefilter candidate(s); 0 fetched
-- Manpower: fetched 72, parsed 72, prefilter 5, hard-pass 3, scored 5, A/M/R/S 0/2/0/3, errors 0 — OK. read OK; 8 title-prefilter candidate(s)
-- Barona: fetched 213, parsed 213, prefilter 20, hard-pass 1, scored 1, A/M/R/S 0/0/0/1, errors 0 — OK. read OK; 15 listing page(s), 20 title-prefilter candidate(s)
-- aTalent: fetched 23, parsed 23, prefilter 8, hard-pass 6, scored 8, A/M/R/S 0/0/4/4, errors 0 — OK. read OK; 13 title-prefilter candidate(s)
-- ICT DIRECT: fetched 10, parsed 10, prefilter 4, hard-pass 3, scored 4, A/M/R/S 2/0/0/2, errors 0 — WARNING. 1 request(s) failed; 4 title-prefilter candidate(s)
-- Adecco: fetched 20, parsed 20, prefilter 7, hard-pass 1, scored 7, A/M/R/S 0/0/1/6, errors 0 — OK. read OK; 7 title-prefilter candidate(s)
+- Manpower: fetched 71, parsed 71, prefilter 5, hard-pass 3, scored 5, A/M/R/S 0/2/0/3, errors 0 — OK. read OK; 9 title-prefilter candidate(s)
+- Barona: fetched 199, parsed 199, prefilter 13, hard-pass 1, scored 1, A/M/R/S 0/0/0/1, errors 0 — OK. read OK; 15 listing page(s), 13 title-prefilter candidate(s)
+- aTalent: fetched 21, parsed 21, prefilter 8, hard-pass 6, scored 8, A/M/R/S 0/0/4/4, errors 0 — OK. read OK; 11 title-prefilter candidate(s)
+- ICT DIRECT: fetched 11, parsed 11, prefilter 5, hard-pass 3, scored 5, A/M/R/S 2/0/0/3, errors 0 — WARNING. 1 request(s) failed; 5 title-prefilter candidate(s)
+- Adecco: fetched 20, parsed 20, prefilter 9, hard-pass 2, scored 9, A/M/R/S 1/0/1/7, errors 0 — OK. read OK; 9 title-prefilter candidate(s)
 - StaffPoint: fetched 6, parsed 6, prefilter 2, hard-pass 1, scored 2, A/M/R/S 1/0/0/1, errors 0 — OK. read OK; 2 title-prefilter candidate(s)
 - Adiente: fetched 8, parsed 8, prefilter 4, hard-pass 4, scored 4, A/M/R/S 1/2/0/1, errors 0 — OK. read OK; 4 title-prefilter candidate(s)
-- Eezy: fetched 18, parsed 18, prefilter 6, hard-pass 1, scored 6, A/M/R/S 0/1/0/5, errors 0 — OK. read OK; 6 title-prefilter candidate(s); listing data retained if TalentAdore detail fails
+- Eezy: fetched 16, parsed 16, prefilter 5, hard-pass 1, scored 5, A/M/R/S 0/1/0/4, errors 0 — OK. read OK; 5 title-prefilter candidate(s); listing data retained if TalentAdore detail fails
 
 Recommendation summary:
-- 🟢 APPLY: 11
+- 🟢 APPLY: 6
 - 🟡 MAYBE: 5
 - 🔵 REVIEW: 14
 - Review reservoir candidates: 14
-- ⚪ SKIP: 78
-Job Radar: found 2 new job(s).
-Checked 108 jobs total.
-Telegram secrets are missing.
-Review reservoir saved: 29 item(s).
-Hidden Opportunities completed: 19 item(s).
+- ⚪ SKIP: 76
+No new jobs found.
+Checked 101 jobs total.
+Review reservoir saved: 33 item(s).
+Hidden Opportunities completed: 22 item(s).
 Weekly review email sent with Hidden Opportunities when available.

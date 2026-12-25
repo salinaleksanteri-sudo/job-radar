@@ -1,37 +1,5 @@
 [
   {
-    "dedupe_key": "avida bank|credit officer|helsinki",
-    "date_seen": "2026-11-20",
-    "company": "aTalent",
-    "title": "Credit Officer",
-    "location": "Helsinki",
-    "source": "aTalent",
-    "score": 45,
-    "recommendation": "Review",
-    "positive_signals": [
-      "coordination / project: asiakaspalvelu",
-      "location: helsinki"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/avida-bank-credit-officer-398069"
-  },
-  {
     "dedupe_key": "vantaan kaupunki|controller talousasiantuntija vtk kiinteistöt oy|vantaan kaupunki",
     "date_seen": "2026-11-27",
     "company": "Kuntarekry",
@@ -1359,5 +1327,274 @@
       }
     ],
     "url": "https://recruitment.fi.adecco.com/jobs/8909134-junior-analyytikko-sijoitusallokaatio-kesatyo-ilmarinen"
+  },
+  {
+    "dedupe_key": "espoon kaupunki|asiantuntija omnian osaamiskeskus|espoon kaupunki",
+    "date_seen": "2026-12-25",
+    "company": "Kuntarekry",
+    "title": "Asiantuntija, Omnian osaamiskeskus",
+    "location": "Espoon kaupunki",
+    "source": "Kuntarekry",
+    "score": 48,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: asiakaspalvelu, järjestelmä, prosessi",
+      "process development: koulutus, prosessi",
+      "coordination / project: asiakaspalvelu",
+      "location: etätyö"
+    ],
+    "negative_signals": [
+      "domain experience risk: sote",
+      "payroll / TE domain: työvoimapalvelut",
+      "sales / commercial: myynti"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": true,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 54,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "domain experience risk",
+      "payroll / TE domain",
+      "sales / commercial"
+    ],
+    "trigger_terms": [
+      "sote",
+      "työvoimapalvelut",
+      "myynti"
+    ],
+    "risks": [
+      {
+        "group": "domain experience risk",
+        "keywords": [
+          "sote"
+        ]
+      },
+      {
+        "group": "payroll / TE domain",
+        "keywords": [
+          "työvoimapalvelut"
+        ]
+      },
+      {
+        "group": "sales / commercial",
+        "keywords": [
+          "myynti"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/asiantuntija-omnian-osaamiskeskus-espoo-05-222-26/"
+  },
+  {
+    "dedupe_key": "vantaan kaupunki|turvallisuusasiantuntija|vantaan kaupunki",
+    "date_seen": "2026-12-25",
+    "company": "Kuntarekry",
+    "title": "Turvallisuusasiantuntija",
+    "location": "Vantaan kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: järjestelmä, prosessi, sidosryhmä",
+      "process development: koulutus, prosessi",
+      "coordination / project: muutos, sidosryhmä",
+      "resource planning: tilannekuva",
+      "location: vantaa"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [
+      "formal language requirement risk"
+    ],
+    "gate_limit": 55,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "formal language requirement risk",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/turvallisuusasiantuntija-vantaa-19113/"
+  },
+  {
+    "dedupe_key": "helsingin kaupunki|suunnitteluasiantuntija luontotiimi|helsingin kaupunki",
+    "date_seen": "2026-12-25",
+    "company": "Kuntarekry",
+    "title": "Suunnitteluasiantuntija, Luontotiimi",
+    "location": "Helsingin kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "SAP / P2P / invoices: sap",
+      "process development: koulutus",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [
+      "formal language requirement risk"
+    ],
+    "gate_limit": 55,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "formal language requirement risk",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/suunnitteluasiantuntija-luontotiimi-kymp-01-36-26/"
+  },
+  {
+    "dedupe_key": "vantaan kaupunki|johdon koordinaattori|vantaan kaupunki",
+    "date_seen": "2026-12-25",
+    "company": "Kuntarekry",
+    "title": "Johdon koordinaattori",
+    "location": "Vantaan kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: asiakaspalvelu, järjestelmä, koordinaattori, ongelmanratkaisu, prosessi",
+      "process development: prosessi",
+      "coordination / project: koordinaattori, asiakaspalvelu",
+      "location: vantaa"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [
+      "formal language requirement risk"
+    ],
+    "gate_limit": 55,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "formal language requirement risk",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/johdon-koordinaattori-vantaa-19106/"
+  },
+  {
+    "dedupe_key": "verohallinto|veroasiantuntija kansainvälinen henkilöverotus vt 11|verohallinto",
+    "date_seen": "2026-12-25",
+    "company": "Valtiolle",
+    "title": "Veroasiantuntija, kansainvälinen henkilöverotus, vt.11",
+    "location": "Verohallinto",
+    "source": "Valtiolle",
+    "score": 57,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: hallinto, järjestelmä",
+      "coordination / project: muutos, neuvonta",
+      "location: turku, helsinki, hybridi, hybrid, etätyö"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö",
+      "domain experience risk: verohallinto, verotus"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": true,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 18,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk",
+      "domain experience risk"
+    ],
+    "trigger_terms": [
+      "päällikkö",
+      "verohallinto",
+      "verotus"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      },
+      {
+        "group": "domain experience risk",
+        "keywords": [
+          "verohallinto",
+          "verotus"
+        ]
+      }
+    ],
+    "url": "https://valtiolle.fi/fi/tyopaikat/veroasiantuntija-kansainvalinen-henkiloverotus-vt.11-27470/"
   }
 ]
