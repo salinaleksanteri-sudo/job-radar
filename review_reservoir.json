@@ -1,381 +1,5 @@
 [
   {
-    "dedupe_key": "vantaan kaupunki|controller talousasiantuntija vtk kiinteistöt oy|vantaan kaupunki",
-    "date_seen": "2026-11-27",
-    "company": "Kuntarekry",
-    "title": "Controller / Talousasiantuntija, VTK Kiinteistöt Oy",
-    "location": "Vantaan kaupunki",
-    "source": "Kuntarekry",
-    "score": 55,
-    "recommendation": "Review",
-    "positive_signals": [
-      "operations / coordination / process core: järjestelmä, prosessi",
-      "SAP / P2P / invoices: sap, lasku",
-      "process development: prosessi",
-      "resource planning: tilannekuva",
-      "location: vantaa"
-    ],
-    "negative_signals": [
-      "seniority risk: päällikkö",
-      "sales / commercial: myynti"
-    ],
-    "gate_reasons": [
-      "formal language requirement risk"
-    ],
-    "gate_limit": 55,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 18,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "formal language requirement risk",
-    "risk_groups": [
-      "seniority risk",
-      "sales / commercial"
-    ],
-    "trigger_terms": [
-      "päällikkö",
-      "myynti"
-    ],
-    "risks": [
-      {
-        "group": "seniority risk",
-        "keywords": [
-          "päällikkö"
-        ]
-      },
-      {
-        "group": "sales / commercial",
-        "keywords": [
-          "myynti"
-        ]
-      }
-    ],
-    "url": "https://kuntarekry.fi/fi/tyopaikat/controller-talousasiantuntija-vtk-kiinteistot-oy-vantaa-18830/"
-  },
-  {
-    "dedupe_key": "oriveden kaupunki|talousasiantuntija|oriveden kaupunki",
-    "date_seen": "2026-11-27",
-    "company": "Kuntarekry",
-    "title": "Talousasiantuntija",
-    "location": "Oriveden kaupunki",
-    "source": "Kuntarekry",
-    "score": 55,
-    "recommendation": "Review",
-    "positive_signals": [
-      "operations / coordination / process core: hallinto, prosessi",
-      "process development: koulutus, prosessi",
-      "location: etätyö"
-    ],
-    "negative_signals": [
-      "seniority risk: päällikkö"
-    ],
-    "gate_reasons": [
-      "formal language requirement risk"
-    ],
-    "gate_limit": 55,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "formal language requirement risk",
-    "risk_groups": [
-      "seniority risk"
-    ],
-    "trigger_terms": [
-      "päällikkö"
-    ],
-    "risks": [
-      {
-        "group": "seniority risk",
-        "keywords": [
-          "päällikkö"
-        ]
-      }
-    ],
-    "url": "https://kuntarekry.fi/fi/tyopaikat/talousasiantuntija-ori-02-3-26/"
-  },
-  {
-    "dedupe_key": "helsingin kaupunki|asiantuntija maanhankinta|helsingin kaupunki",
-    "date_seen": "2026-11-27",
-    "company": "Kuntarekry",
-    "title": "Asiantuntija, Maanhankinta",
-    "location": "Helsingin kaupunki",
-    "source": "Kuntarekry",
-    "score": 47,
-    "recommendation": "Review",
-    "positive_signals": [
-      "process development: koulutus",
-      "location: helsinki"
-    ],
-    "negative_signals": [
-      "seniority risk: päällikkö"
-    ],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [
-      "seniority risk"
-    ],
-    "trigger_terms": [
-      "päällikkö"
-    ],
-    "risks": [
-      {
-        "group": "seniority risk",
-        "keywords": [
-          "päällikkö"
-        ]
-      }
-    ],
-    "url": "https://kuntarekry.fi/fi/tyopaikat/asiantuntija-maanhankinta-kymp-01-32-26/"
-  },
-  {
-    "dedupe_key": "verohallinto|veroasiantuntija asiakastietojen hallinta kaksikielinen vt 9|verohallinto",
-    "date_seen": "2026-11-27",
-    "company": "Valtiolle",
-    "title": "Veroasiantuntija, asiakastietojen hallinta, kaksikielinen, vt.9",
-    "location": "Verohallinto",
-    "source": "Valtiolle",
-    "score": 39,
-    "recommendation": "Review",
-    "positive_signals": [
-      "operations / coordination / process core: hallinto, järjestelmä",
-      "coordination / project: muutos, neuvonta",
-      "location: turku, helsinki, hybridi, hybrid, etätyö"
-    ],
-    "negative_signals": [
-      "seniority risk: päällikkö",
-      "domain experience risk: verohallinto, verotus",
-      "tax domain: verovalvonta, lautakuntaesittely"
-    ],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": true,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 36,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [
-      "seniority risk",
-      "domain experience risk",
-      "tax domain"
-    ],
-    "trigger_terms": [
-      "päällikkö",
-      "verohallinto",
-      "verotus",
-      "verovalvonta",
-      "lautakuntaesittely"
-    ],
-    "risks": [
-      {
-        "group": "seniority risk",
-        "keywords": [
-          "päällikkö"
-        ]
-      },
-      {
-        "group": "domain experience risk",
-        "keywords": [
-          "verohallinto",
-          "verotus"
-        ]
-      },
-      {
-        "group": "tax domain",
-        "keywords": [
-          "verovalvonta",
-          "lautakuntaesittely"
-        ]
-      }
-    ],
-    "url": "https://valtiolle.fi/fi/tyopaikat/veroasiantuntija-asiakastietojen-hallinta-kaksikielinen-vt.9-26720/"
-  },
-  {
-    "dedupe_key": "avain asunnot|myyntikoordinaattori|helsinki",
-    "date_seen": "2026-11-27",
-    "company": "aTalent",
-    "title": "Myyntikoordinaattori",
-    "location": "Helsinki",
-    "source": "aTalent",
-    "score": 39,
-    "recommendation": "Review",
-    "positive_signals": [
-      "operations / coordination / process core: asiakaspalvelu, koordinaattori",
-      "coordination / project: koordinaattori, asiakaspalvelu",
-      "location: helsinki"
-    ],
-    "negative_signals": [
-      "sales / commercial: myynti"
-    ],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 18,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [
-      "sales / commercial"
-    ],
-    "trigger_terms": [
-      "myynti"
-    ],
-    "risks": [
-      {
-        "group": "sales / commercial",
-        "keywords": [
-          "myynti"
-        ]
-      }
-    ],
-    "url": "https://atalent.fi/open-position/avain-asunnot-myyntikoordinaattori-399975"
-  },
-  {
-    "dedupe_key": "?|hr consultant|helsinki",
-    "date_seen": "2026-11-27",
-    "company": "aTalent",
-    "title": "HR Consultant",
-    "location": "Salomonkatu 17 B, 00100 Helsinki",
-    "source": "aTalent",
-    "score": 39,
-    "recommendation": "Review",
-    "positive_signals": [
-      "location: helsinki"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/atalent-hr-consultant-399788"
-  },
-  {
-    "dedupe_key": "?|avoin hakemus hr konsultin työtehtäviin atalentille|helsinki",
-    "date_seen": "2026-11-27",
-    "company": "aTalent",
-    "title": "Avoin hakemus HR-konsultin työtehtäviin aTalentille",
-    "location": "Helsinki",
-    "source": "aTalent",
-    "score": 47,
-    "recommendation": "Review",
-    "positive_signals": [
-      "process development: prosessi",
-      "location: helsinki"
-    ],
-    "negative_signals": [],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 0,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [],
-    "trigger_terms": [],
-    "risks": [],
-    "url": "https://atalent.fi/open-position/atalent-avoin-hakemus-hr-konsultin-tyotehtaviin-atalentille-169466"
-  },
-  {
-    "dedupe_key": "?|atalent avoin hakemus rekrytoinnin työtehtäviin atalentille|helsinki",
-    "date_seen": "2026-11-27",
-    "company": "aTalent",
-    "title": "aTalent Avoin hakemus rekrytoinnin työtehtäviin aTalentille",
-    "location": "Helsinki",
-    "source": "aTalent",
-    "score": 55,
-    "recommendation": "Review",
-    "positive_signals": [
-      "operations / coordination / process core: coordinator, järjestelmä, koordinaattori, prosessi",
-      "process development: prosessi",
-      "coordination / project: koordinaattori, projektinhallinta, muutos",
-      "location: helsinki"
-    ],
-    "negative_signals": [
-      "seniority risk: manager"
-    ],
-    "gate_reasons": [],
-    "gate_limit": 100,
-    "seniority_risk": false,
-    "domain_risk": false,
-    "data_bi_risk": false,
-    "seniority_penalty": 0,
-    "domain_penalty": 0,
-    "data_bi_penalty": 0,
-    "marketing_penalty": 25,
-    "problem_solving_bonus": 0,
-    "location_penalty": 0,
-    "reason_for_inclusion": "recommendation=Review",
-    "reason_for_rejection": "",
-    "risk_groups": [
-      "seniority risk"
-    ],
-    "trigger_terms": [
-      "manager"
-    ],
-    "risks": [
-      {
-        "group": "seniority risk",
-        "keywords": [
-          "manager"
-        ]
-      }
-    ],
-    "url": "https://atalent.fi/open-position/atalent-avoin-hakemus-rekrytoinnin-tyotehtaviin-atalentille-77716"
-  },
-  {
     "dedupe_key": "vantaan kaupunki|palkkapalveluasiantuntija ovtes|vantaan kaupunki",
     "date_seen": "2026-12-04",
     "company": "Kuntarekry",
@@ -1596,5 +1220,223 @@
       }
     ],
     "url": "https://valtiolle.fi/fi/tyopaikat/veroasiantuntija-kansainvalinen-henkiloverotus-vt.11-27470/"
+  },
+  {
+    "dedupe_key": "vantaan kaupunki|elintapaneuvonnan koordinaattori liikkuva opiskelu lisää liikettä liikuntaneuvonnalla hanke|vantaan kaupunki",
+    "date_seen": "2027-01-01",
+    "company": "Kuntarekry",
+    "title": "Elintapaneuvonnan koordinaattori, Liikkuva opiskelu - lisää liikettä liikuntaneuvonnalla -hanke",
+    "location": "Vantaan kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: järjestelmä, koordinaattori, prosessi, sidosryhmä",
+      "process development: koulutus, prosessi",
+      "coordination / project: koordinaattori, muutos, sidosryhmä, neuvonta",
+      "location: vantaa"
+    ],
+    "negative_signals": [],
+    "gate_reasons": [
+      "formal language requirement risk"
+    ],
+    "gate_limit": 55,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "formal language requirement risk",
+    "risk_groups": [],
+    "trigger_terms": [],
+    "risks": [],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/elintapaneuvonnan-koordinaattori-liikkuva-opiskelu-lisaa-liiketta-liikuntaneuvonnalla-hanke-vantaa-19114/"
+  },
+  {
+    "dedupe_key": "helsingin kaupunki|projektipäällikkö helsingin työllisyyspalvelut|helsingin kaupunki",
+    "date_seen": "2027-01-01",
+    "company": "Kuntarekry",
+    "title": "Projektipäällikkö, Helsingin työllisyyspalvelut",
+    "location": "Helsingin kaupunki",
+    "source": "Kuntarekry",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "resource planning: tilannekuva",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: päällikkö"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": true,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 25,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "seniority risk"
+    ],
+    "trigger_terms": [
+      "päällikkö"
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "päällikkö"
+        ]
+      }
+    ],
+    "url": "https://kuntarekry.fi/fi/tyopaikat/projektipaallikko-helsingin-tyollisyyspalvelut-typa-02-24-26/"
+  },
+  {
+    "dedupe_key": "?|nordic growth & marketing coordinator swe|helsinki",
+    "date_seen": "2027-01-01",
+    "company": "Manpower",
+    "title": "Nordic Growth & Marketing Coordinator SWE",
+    "location": "Helsinki, Uusimaa",
+    "source": "Manpower",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: coordinator, prosessi",
+      "SAP / P2P / invoices: sap",
+      "process development: prosessi",
+      "location: helsinki"
+    ],
+    "negative_signals": [],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 0,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 25,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [],
+    "trigger_terms": [],
+    "risks": [],
+    "url": "https://www.manpower.fi/tyo/nordic-growth-and-marketing-coordinator-swe-289890"
+  },
+  {
+    "dedupe_key": "?|head of group control & finance development|helsinki",
+    "date_seen": "2027-01-01",
+    "company": "Manpower",
+    "title": "Head of Group Control & Finance Development",
+    "location": "Helsinki, Uusimaa",
+    "source": "Manpower",
+    "score": 62,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: erp, implementation, operations, process, stakeholder, stakeholders, system, systems",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "seniority risk: head of",
+      "data / BI / analytics risk:  bi "
+    ],
+    "gate_reasons": [
+      "English is a strong working-language requirement"
+    ],
+    "gate_limit": 85,
+    "seniority_risk": true,
+    "domain_risk": false,
+    "data_bi_risk": true,
+    "seniority_penalty": 25,
+    "domain_penalty": 0,
+    "data_bi_penalty": 18,
+    "marketing_penalty": 0,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "English is a strong working-language requirement",
+    "risk_groups": [
+      "seniority risk",
+      "data / BI / analytics risk"
+    ],
+    "trigger_terms": [
+      "head of",
+      " bi "
+    ],
+    "risks": [
+      {
+        "group": "seniority risk",
+        "keywords": [
+          "head of"
+        ]
+      },
+      {
+        "group": "data / BI / analytics risk",
+        "keywords": [
+          " bi "
+        ]
+      }
+    ],
+    "url": "https://www.manpower.fi/tyo/head-of-group-control-and-finance-development-289870"
+  },
+  {
+    "dedupe_key": "?|nordic growth & marketing coordinator|helsinki",
+    "date_seen": "2027-01-01",
+    "company": "Manpower",
+    "title": "Nordic Growth & Marketing Coordinator",
+    "location": "Helsinki, Uusimaa",
+    "source": "Manpower",
+    "score": 55,
+    "recommendation": "Review",
+    "positive_signals": [
+      "operations / coordination / process core: coordinator, järjestelmä, prosessi",
+      "SAP / P2P / invoices: sap",
+      "process development: prosessi",
+      "location: helsinki"
+    ],
+    "negative_signals": [
+      "sales / commercial: myynti"
+    ],
+    "gate_reasons": [],
+    "gate_limit": 100,
+    "seniority_risk": false,
+    "domain_risk": false,
+    "data_bi_risk": false,
+    "seniority_penalty": 0,
+    "domain_penalty": 18,
+    "data_bi_penalty": 0,
+    "marketing_penalty": 25,
+    "problem_solving_bonus": 0,
+    "location_penalty": 0,
+    "reason_for_inclusion": "recommendation=Review",
+    "reason_for_rejection": "",
+    "risk_groups": [
+      "sales / commercial"
+    ],
+    "trigger_terms": [
+      "myynti"
+    ],
+    "risks": [
+      {
+        "group": "sales / commercial",
+        "keywords": [
+          "myynti"
+        ]
+      }
+    ],
+    "url": "https://www.manpower.fi/tyo/nordic-growth-and-marketing-coordinator-289866"
   }
 ]
